@@ -123,15 +123,16 @@
   }
 
   .convo-frame {
-    position: relative; border-radius: 18px; border: 1px solid var(--rule);
-    background: #EBE6DE; padding: 10px; margin-bottom: 12px;
+    position: relative; border-radius: 28px; border: 1px solid var(--rule);
+    background: #EBE6DE; padding: 10px; margin: 0 auto 12px;
+    max-width: 340px;
   }
   .convo-frame video {
-    display: block; width: 100%; height: auto; aspect-ratio: 1 / 1;
-    object-fit: cover; object-position: 12px center; border-radius: 12px;
+    display: block; width: 100%; height: auto; aspect-ratio: 720 / 1558;
+    object-fit: cover; border-radius: 20px; background: #EDE6D6;
   }
   .convo-caption {
-    margin: 0 0 40px; font-size: 0.82rem; color: var(--soft); line-height: 1.5;
+    margin: 0 auto 40px; max-width: 340px; text-align: center; font-size: 0.82rem; color: var(--soft); line-height: 1.5;
   }
 
   .exp-points { padding-top: 28px; border-top: 1px solid var(--rule); max-width: 560px; }
@@ -334,10 +335,10 @@
 
   <div class="convo-frame">
     <video autoplay loop muted playsinline width="100%">
-      <source src="/public/demo-v4.mp4" type="video/mp4" />
+      <source src="/public/demo-v5.mp4" type="video/mp4" />
     </video>
   </div>
-  <p class="convo-caption">A real conversation with Sae &mdash; from a vague reaction to seeing what it was actually about.</p>
+  <p class="convo-caption">An example session with Sae &mdash; from a feeling that&rsquo;s hard to explain to seeing what it was actually about.</p>
 
   <div class="exp-points">
     <div class="exp-point">
