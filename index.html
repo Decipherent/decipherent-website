@@ -123,18 +123,28 @@
   }
 
   .convo-frame {
-    position: relative; border-radius: 18px; border: 1px solid var(--rule);
-    background: #EBE6DE; padding: 10px; margin-bottom: 12px;
+    position: relative; border-radius: 28px; border: 1px solid var(--rule);
+    background: #EBE6DE; padding: 10px; margin: 0 auto 12px;
+    max-width: 260px;
   }
   .convo-frame video {
-    display: block; width: 100%; height: auto; aspect-ratio: 1 / 1;
-    object-fit: cover; object-position: 12px center; border-radius: 12px;
+    display: block; width: 100%; height: auto; aspect-ratio: 720 / 1558;
+    object-fit: cover; border-radius: 20px; background: #EDE6D6;
   }
   .convo-caption {
-    margin: 0 0 40px; font-size: 0.82rem; color: var(--soft); line-height: 1.5;
+    margin: 0 auto; max-width: 260px; text-align: center; font-size: 0.82rem; color: var(--soft); line-height: 1.5;
   }
 
   .exp-points { padding-top: 28px; border-top: 1px solid var(--rule); max-width: 560px; }
+
+  /* Demo on the left, the three points on the right (stacks on narrow screens) */
+  .exp-grid { display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: center; }
+  .exp-grid .exp-points { padding-top: 0; border-top: 0; }
+  .exp-grid .exp-closing { margin-top: 32px; }
+  @media (max-width: 720px) {
+    .exp-grid { grid-template-columns: 1fr; gap: 36px; }
+    .exp-grid .exp-points { padding-top: 28px; border-top: 1px solid var(--rule); }
+  }
   .exp-point { margin-bottom: 22px; }
   .exp-point:last-child { margin-bottom: 0; }
   .exp-point-claim {
@@ -332,13 +342,17 @@
   <p class="exp-lead">You don&rsquo;t have to know what&rsquo;s wrong before you start.</p>
   <p class="exp-body">Bring it as it is &mdash; unfinished, unclear, half-formed. That&rsquo;s enough to begin. The conversation is what makes it clearer, not the other way around.</p>
 
+  <div class="exp-grid">
+  <div class="exp-media">
   <div class="convo-frame">
     <video autoplay loop muted playsinline width="100%">
-      <source src="/public/demo-v4.mp4" type="video/mp4" />
+      <source src="/public/demo-v5.mp4" type="video/mp4" />
     </video>
   </div>
-  <p class="convo-caption">A real conversation with Sae &mdash; from a vague reaction to seeing what it was actually about.</p>
+  <p class="convo-caption">An example session with Sae &mdash; from a feeling that&rsquo;s hard to explain to seeing what it was actually about.</p>
+  </div>
 
+  <div class="exp-text">
   <div class="exp-points">
     <div class="exp-point">
       <p class="exp-point-claim">Start with what you know.</p>
@@ -355,6 +369,8 @@
   </div>
 
   <p class="closing exp-closing">You don&rsquo;t need to know what you&rsquo;re looking for. You just need to start talking.</p>
+  </div>
+  </div>
 </main>
 
 <main class="section proof-section">
